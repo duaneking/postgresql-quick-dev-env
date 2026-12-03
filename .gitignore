@@ -1,0 +1,4 @@
+# This is here to protect you from yourself.
+.env
+.env.*
+!.env.example
